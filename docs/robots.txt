@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harmain11.github.io/fluid-tensors-edit-interactions/sitemap.xml

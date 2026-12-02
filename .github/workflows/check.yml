@@ -1,0 +1,16 @@
+name: Research file checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  public-summaries:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify bundled public supplement
+        run: |
+          python -m zipfile -e downloads/Paper_2_Public_Supplement.zip /tmp/paper2-supplement
+          python /tmp/paper2-supplement/verify_public_summaries.py

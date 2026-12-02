@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying Fluid Tensors Paper 2 preprint when using this work. The Zenodo DOI will be added after publication."
+title: "Fluid Tensors: Predicting Interactions Between Transformer Weight Edits"
+authors:
+  - family-names: Dastgir
+    given-names: Harmain
+    orcid: "https://orcid.org/0009-0004-1090-545X"
+version: 1.0.0
+date-released: 2026-12-02
+license: CC-BY-4.0
+url: "https://harmain11.github.io/fluid-tensors-edit-interactions/"
+repository-code: "https://github.com/Harmain11/fluid-tensors-edit-interactions"
+keywords:
+  - Fluid Tensors
+  - transformer weight editing
+  - model merging
+  - numerical precision
+  - finite differences
