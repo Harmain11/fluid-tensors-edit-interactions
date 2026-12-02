@@ -54,7 +54,7 @@ The original source archive contains dataset-derived text and model-derived edit
 
 ### Citation and declarations
 
-Use the repository's **Cite this repository** feature. The Zenodo record remains a draft until publication; no active Paper 2 DOI is claimed here.
+Use the repository's **Cite this repository** feature. Published Zenodo preprint: [10.5281/zenodo.24746619](https://doi.org/10.5281/zenodo.24746619).
 
 No research funding or conflicts of interest were reported. AI tools assisted with writing and code analysis. Author-generated materials are CC BY 4.0; dependencies and external resources retain their own terms.
 
