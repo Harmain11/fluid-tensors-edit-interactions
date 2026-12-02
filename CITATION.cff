@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying Fluid Tensors Paper 2 preprint when using this work. The Zenodo DOI will be added after publication."
+message: "Please cite the accompanying Fluid Tensors Paper 2 preprint when using this work. Zenodo preprint DOI: 10.5281/zenodo.24746619."
 title: "Fluid Tensors: Predicting Interactions Between Transformer Weight Edits"
 authors:
   - family-names: Dastgir
@@ -16,3 +16,5 @@ keywords:
   - model merging
   - numerical precision
   - finite differences
+
+doi: "10.5281/zenodo.24746619"
