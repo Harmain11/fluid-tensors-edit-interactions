@@ -1,0 +1,17 @@
+model,size,method,r2
+HuggingFaceTB/SmolLM2-360M,3,central_pair_sum,0.8898011300786762
+HuggingFaceTB/SmolLM2-360M,3,measured_pair_sum,0.9993868041687346
+HuggingFaceTB/SmolLM2-360M,4,central_pair_sum,0.7630923366523793
+HuggingFaceTB/SmolLM2-360M,4,measured_pair_sum,0.9982006202642694
+HuggingFaceTB/SmolLM2-360M,6,central_pair_sum,0.896498821904428
+HuggingFaceTB/SmolLM2-360M,6,measured_pair_sum,0.9962043616456291
+HuggingFaceTB/SmolLM2-360M,8,central_pair_sum,0.8541021949842774
+HuggingFaceTB/SmolLM2-360M,8,measured_pair_sum,0.9932802638756179
+Qwen/Qwen2.5-0.5B,3,central_pair_sum,0.9310147379045591
+Qwen/Qwen2.5-0.5B,3,measured_pair_sum,0.9922276152197793
+Qwen/Qwen2.5-0.5B,4,central_pair_sum,0.8898753211259461
+Qwen/Qwen2.5-0.5B,4,measured_pair_sum,0.994179808105765
+Qwen/Qwen2.5-0.5B,6,central_pair_sum,0.6809437911276088
+Qwen/Qwen2.5-0.5B,6,measured_pair_sum,0.9332507071647621
+Qwen/Qwen2.5-0.5B,8,central_pair_sum,0.27714153391366636
+Qwen/Qwen2.5-0.5B,8,measured_pair_sum,0.5521886512484627

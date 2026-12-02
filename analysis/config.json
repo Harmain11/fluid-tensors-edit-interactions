@@ -1,0 +1,56 @@
+{
+  "PRESET": "CONFIRM",
+  "MODELS": [
+    "Qwen/Qwen2.5-0.5B",
+    "HuggingFaceTB/SmolLM2-360M"
+  ],
+  "SEEDS": [
+    66001,
+    66002,
+    66003
+  ],
+  "N_EDITS": 8,
+  "TRAIN_N": 128,
+  "CAL_N": 0,
+  "TEST_N": 64,
+  "STEPS": 24,
+  "RANK": 4,
+  "LR": 0.001,
+  "BATCH": 4,
+  "MAX_LEN": 256,
+  "TASKS": [
+    "arc",
+    "math",
+    "boolq",
+    "news"
+  ],
+  "DIAG_TASKS": [
+    "arc",
+    "boolq"
+  ],
+  "SCALES": [
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "H": 0.0625,
+  "H_CHECK": 0.03125,
+  "N_PAIRS": 28,
+  "N_PER_SIZE": 4,
+  "PREC_N": 16,
+  "PREC_PAIRS": 4,
+  "HVP_N": 2,
+  "HVP_PAIRS": 2,
+  "SIGN_FLOOR": 1e-05,
+  "REF_GATE_R2": 0.8,
+  "REF_GATE_SIGN": 0.85,
+  "protocol": "6.0",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.51.3",
+    "datasets": "3.6.0",
+    "scipy": "1.16.3"
+  }
+}
